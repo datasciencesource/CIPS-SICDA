@@ -185,3 +185,7 @@ Changes for public release:
 
 If you use these materials, please cite the article above. Repository:
 <https://github.com/datasciencesource/CIPS-SICDA>
+
+> **All materials are in `CIPS-SICDA_revision1.zip`.** Download it and extract it;
+> the folder layout and commands below refer to the extracted `scripts/` folder.
+> The original 60-run submission is kept in `archive/original_submission/`.
